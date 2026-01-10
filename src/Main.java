@@ -24,7 +24,7 @@ public class Main {
             System.out.println("Держитесь! Осталось " + distance + " метров");
         }
 
-        System.out.println("task 3.1 скорее всего неправильное");
+        System.out.println("task 3.1");
 
         int saveMoney = 5000;
         int day = 1;
@@ -37,17 +37,17 @@ public class Main {
         }
         System.out.println("Количество дней равно - " + day);
 
-        System.out.println("task 3.2 - не работает, исправить");
+        System.out.println("task 3.2");
 
         saveMoney = 5000;
         day = 1;
         for (; saveMoney > 0;) {
+            day++;
             if (day % 5 == 0)
                 continue;
-            day++;
             saveMoney = saveMoney - 100;
-            System.out.println("Количество дней равно - " + day);
         }
+        System.out.println("Количество дней равно - " + day);
 
         System.out.println("task 4");
 
